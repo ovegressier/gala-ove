@@ -1,20 +1,8 @@
-<!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Grande soirée de gala annuelle de l'association O.V.E. – samedi 12 juin 2027, 21h jusqu'à l'aube, Salon Sabrina, 42 chemin des Fourches, Saint-Denis. Réservation en ligne.">
-<meta property="og:title" content="Gala OVE – 12 juin 2027, Salon Sabrina">
-<meta property="og:description" content="Soirée de gala de 21h à l'aube · 80 € tout compris · Réservez votre place.">
-<meta property="og:image" content="entree-salon-sabrina.jpg">
-<link rel="icon" type="image/png" href="logo-ove.png">
-<title>Gala OVE</title>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Gala O.V.E. 2027</title><meta name="description" content="Grande soirée de gala annuelle de l'association O.V.E. – samedi 12 juin 2027, Salon Sabrina, Saint-Denis. Réservation et dons pour Gressier."><link rel="icon" href="logo-ove.png"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap">
 <style>
-html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}
-
 /* Layout: night-gala invitation — a lit doorway hero, then an "invitation card" of facts, then reservation, programme, news and gallery on deep navy. Single dark world by choice. */
 :root{
   color-scheme: dark;
@@ -62,6 +50,19 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .btn-red:hover{background:var(--red-deep)}
 .btn-ghost{border-color:rgba(243,237,226,.35);color:var(--ivory);background:transparent}
 .btn-small{padding:9px 16px;font-size:.85rem}
+.btn-gold{background:var(--gold);color:#121a35}
+.btn-gold:hover{background:#e6c682}
+.bar-cta{display:flex;gap:8px}
+.solid-sub{margin:14px auto 0;text-align:center;color:var(--muted);max-width:620px}
+.solid-cta{display:flex;justify-content:center;margin-top:18px}
+.solid-note{margin:10px 0 0;text-align:center;font-size:.8rem;color:var(--muted)}
+.music{position:fixed;right:max(16px, env(safe-area-inset-right, 0px));bottom:calc(16px + env(safe-area-inset-bottom, 0px));z-index:40;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;border:1px solid rgba(217,180,106,.55);background:rgba(11,18,38,.92);backdrop-filter:blur(8px);color:var(--ivory);font:600 .82rem var(--body);cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.music:hover{border-color:var(--gold)}
+.music .ico{font-size:1rem;line-height:1}
+.music.hint{animation:pulse 1.6s ease-in-out 3}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(217,180,106,.25),0 8px 24px rgba(0,0,0,.35)}}
+@media (max-width:760px){.music{bottom:calc(78px + env(safe-area-inset-bottom, 0px));padding:9px 12px}.music .lbl{display:none}}
+@media (max-width:420px){.bar-cta .btn-gold{padding:8px 12px}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;min-height:min(92vh,860px);display:flex;align-items:flex-end}
@@ -158,6 +159,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .addr{font-family:var(--display);font-size:1.7rem;font-weight:600;line-height:1.25;margin:14px 0 18px}
 .access-actions{display:flex;flex-wrap:wrap;gap:10px}
 
+.solid{padding-block:36px;background:linear-gradient(90deg,rgba(59,127,208,.18),rgba(210,34,62,.18));border-top:1px solid var(--line)}
+.solid-txt{margin:0 auto;max-width:760px;text-align:center;font-family:var(--display);font-size:clamp(1.35rem,3vw,1.85rem);font-weight:600;line-height:1.3;color:var(--ivory);text-wrap:balance}
 footer{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);font-size:.85rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
 
@@ -222,17 +225,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
   .hero .wrap > *{max-width:560px}
 }
 </style>
-</head>
-<body>
-
 
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="#accueil"><img src="logo-ove.png" alt="">O.V.E.</a>
     <nav class="nav" aria-label="Sections">
-      <a href="#infos">Infos</a><a href="#reserver">Réserver</a><a href="#programme">Programme</a><a href="#actus">Actualités</a><a href="#galerie">Galerie</a><a href="#acces">Accès</a>
+      <a href="#infos">Infos</a><a href="#reserver">Réserver</a><a href="#programme">Programme</a><a href="#actus">Actualités</a><a href="#galerie">Galerie</a><a href="#acces">Accès</a><a href="#don">Faire un don</a>
     </nav>
-    <a class="btn btn-red btn-small" href="#reserver">Réserver</a>
+    <div class="bar-cta"><a class="btn btn-gold btn-small" href="https://form.jotform.com/263309169591061" target="_blank" rel="noopener">Faire un don</a><a class="btn btn-red btn-small" href="#reserver">Réserver</a></div>
   </div>
 </header>
 
@@ -257,6 +257,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
       </div>
       <div class="hero-cta">
         <a class="btn btn-red" href="#reserver">Réserver ma place · 80 €</a>
+        <a class="btn btn-gold" href="https://form.jotform.com/263309169591061" target="_blank" rel="noopener">Faire un don</a>
         <a class="btn btn-ghost" href="#infos">Toutes les infos</a>
       </div>
     </div>
@@ -328,6 +329,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
         <p>Cette page est mise à jour tout au long de l'année 2027, jusqu'au jour de la soirée.</p>
       </div>
       <div class="news">
+        <article class="item"><time datetime="2026-11-28">28 novembre 2026</time><div><h3>Les dons en ligne sont ouverts</h3><p>Tous les bénéfices de la soirée iront directement aux déplacés et aux démunis de Gressier. <a href="https://form.jotform.com/263309169591061" target="_blank" rel="noopener">Faire un don</a>.</p></div></article>
         <article class="item"><time datetime="2026-11-27">27 novembre 2026</time><div><h3>Le site du Gala O.V.E. 2027 est en ligne</h3><p>Retrouvez ici toutes les informations, la réservation et bientôt les photos.</p></div></article>
         <article class="item"><time datetime="2026-11-27">Novembre 2026</time><div><h3>Les réservations sont ouvertes</h3><p>Réservez et payez en ligne avec PayPal depuis la rubrique Réserver, ou appelez le 06 80 11 75 34.</p></div></article>
         <article class="item"><time datetime="2027-06-01">1er juin 2027</time><div><h3>Date limite de réservation</h3><p>Pensez à réserver avant cette date pour participer à la soirée.</p></div></article>
@@ -372,6 +374,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
       </div>
     </div>
   </section>
+  <section class="solid" id="don" aria-label="Solidarité Gressier">
+    <div class="wrap">
+      <p class="solid-txt"><span aria-hidden="true">❤️</span> Tous les bénéfices de la soirée seront distribués directement aux déplacés et aux démunis de Gressier.</p>
+      <p class="solid-sub">Vous ne pouvez pas venir ? Vous pouvez quand même aider les familles de Gressier.</p>
+      <div class="solid-cta"><a class="btn btn-gold" href="https://form.jotform.com/263309169591061" target="_blank" rel="noopener">❤️ Faire un don en ligne</a></div>
+      <p class="solid-note">Paiement sécurisé par PayPal · le formulaire s'ouvre dans un nouvel onglet</p>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -382,6 +392,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 </footer>
 <nav class="mbar" aria-label="Actions rapides"><a class="btn btn-red" href="#reserver">Réserver · 80 €</a><a class="btn btn-ghost" href="https://wa.me/33680117534?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20pour%20le%20Gala%20O.V.E.%20du%2012%20juin%202027." target="_blank" rel="noopener">WhatsApp</a></nav>
 <div class="toast" id="toast" hidden></div>
+<button class="music hint" id="music" type="button" aria-pressed="false" aria-label="Activer la musique de fond"><span class="ico" aria-hidden="true">🔇</span><span class="lbl">Musique</span></button>
 
 <script>
 (function(){
@@ -413,5 +424,33 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 })();
 </script>
 
-</body>
-</html>
+<audio id="bgm" src="musique-gala-ove.mp3" loop preload="auto"></audio>
+<script>
+/* Musique de fond : chanson de l'association, en boucle.
+   Les navigateurs interdisent le son automatique : elle démarre au premier clic ou toucher sur la page. */
+(function(){
+  var btn=document.getElementById('music'), ico=btn.querySelector('.ico'), lbl=btn.querySelector('.lbl'), au=document.getElementById('bgm');
+  var VOL=0.18, muted=false, playing=false, fade=null;
+  try{muted=localStorage.getItem('ove-music')==='off';}catch(e){}
+  function ramp(to,ms,done){ clearInterval(fade); var from=au.volume, n=Math.max(1,Math.round(ms/40)), k=0;
+    fade=setInterval(function(){ k++; au.volume=Math.min(1,Math.max(0,from+(to-from)*k/n)); if(k>=n){clearInterval(fade); if(done)done();} },40); }
+  function ui(){ ico.textContent=playing?'🔊':'🔇'; lbl.textContent=playing?'Couper la musique':'Musique'; btn.setAttribute('aria-pressed',playing); btn.setAttribute('aria-label',playing?'Couper la musique de fond':'Activer la musique de fond'); if(playing) btn.classList.remove('hint'); }
+  function start(){ au.volume=0; var pr=au.play(); playing=true; ui(); ramp(VOL,1500);
+    if(pr&&pr.catch) pr.catch(function(){ playing=false; ui(); }); }
+  function stop(){ playing=false; ui(); ramp(0,400,function(){ if(!playing) au.pause(); }); }
+  function save(v){ try{localStorage.setItem('ove-music',v);}catch(e){} }
+  btn.addEventListener('click',function(e){ e.stopPropagation(); if(playing){stop();muted=true;save('off');} else {muted=false;save('on');start();} });
+  var EV=['pointerdown','keydown','touchend'];
+  function first(){ EV.forEach(function(n){document.removeEventListener(n,first,true);}); if(!muted&&!playing) start(); }
+  EV.forEach(function(n){document.addEventListener(n,first,true);});
+  document.addEventListener('visibilitychange',function(){ if(document.hidden){ if(playing) au.pause(); } else if(playing){ au.play().catch(function(){}); } });
+  au.addEventListener('error',function(){ btn.hidden=true; });
+  // Quand on change de rubrique dans le menu, la chanson repart du début
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a||!playing) return;
+    au.volume=0; au.currentTime=0; au.play().catch(function(){}); ramp(VOL,900);
+  });
+})();
+</script>
+
+</body></html>
