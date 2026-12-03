@@ -147,6 +147,25 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 14px;font-size:.85rem;background:linear-gradient(transparent,rgba(11,18,38,.9))}
 .after{grid-column:1/-1;border:1px dashed var(--line);border-radius:14px;padding:22px;text-align:center;color:var(--muted)}
 
+/* souvenirs 2026 */
+.mem-head{display:grid;gap:8px;margin:56px 0 22px;max-width:640px}
+.mem-head h3{font-size:clamp(1.6rem,3.4vw,2.2rem)}
+.mem-head p{margin:0;color:var(--muted)}
+.mems{columns:3 260px;column-gap:14px}
+.mem{display:block;width:100%;margin:0 0 14px;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--night-2);cursor:zoom-in;break-inside:avoid;position:relative;color:var(--ivory);font:inherit;text-align:left}
+.mem img{display:block;width:100%;height:auto;transition:transform .35s ease}
+.mem:hover img{transform:scale(1.03)}
+.mem span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;font-size:.85rem;font-weight:600;background:linear-gradient(transparent,rgba(11,18,38,.92))}
+@media (max-width:560px){.mems{columns:2;column-gap:10px}.mem{margin-bottom:10px}.mem span{font-size:.75rem;padding:20px 10px 8px}}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(5,9,20,.94);display:grid;grid-template-rows:1fr auto;place-items:center;padding:calc(56px + env(safe-area-inset-top,0px)) 12px calc(16px + env(safe-area-inset-bottom,0px))}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;min-height:0}
+.lb figure{margin:0;display:grid;place-items:center;width:100%;height:100%;min-height:0}
+.lb p{margin:12px 0 0;color:var(--ivory);font-weight:600;text-align:center}
+.lb button{position:absolute;border:1px solid rgba(243,237,226,.35);background:rgba(11,18,38,.7);color:var(--ivory);width:48px;height:48px;border-radius:50%;font-size:1.4rem;cursor:pointer;display:grid;place-items:center}
+.lb .x{top:calc(10px + env(safe-area-inset-top,0px));right:12px}
+.lb .pv{left:12px;top:50%;transform:translateY(-50%)}
+.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+
 /* association + access */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:40px}
 @media (max-width:760px){.duo{grid-template-columns:1fr}}
@@ -329,6 +348,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
         <p>Cette page est mise à jour tout au long de l'année 2027, jusqu'au jour de la soirée.</p>
       </div>
       <div class="news">
+        <article class="item"><time datetime="2026-11-29">29 novembre 2026</time><div><h3>Les souvenirs du gala 2026 sont en ligne</h3><p>Revivez la soirée du 6 juin 2026 au Salon Sabrina dans la <a href="#galerie">Galerie</a>.</p></div></article>
         <article class="item"><time datetime="2026-11-28">28 novembre 2026</time><div><h3>Les dons en ligne sont ouverts</h3><p>Tous les bénéfices de la soirée iront directement aux déplacés et aux démunis de Gressier. <a href="https://form.jotform.com/263309169591061" target="_blank" rel="noopener">Faire un don</a>.</p></div></article>
         <article class="item"><time datetime="2026-11-27">27 novembre 2026</time><div><h3>Le site du Gala O.V.E. 2027 est en ligne</h3><p>Retrouvez ici toutes les informations, la réservation et bientôt les photos.</p></div></article>
         <article class="item"><time datetime="2026-11-27">Novembre 2026</time><div><h3>Les réservations sont ouvertes</h3><p>Réservez et payez en ligne avec PayPal depuis la rubrique Réserver, ou appelez le 06 80 11 75 34.</p></div></article>
@@ -347,6 +367,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
         <figure><img src="entree-salon-sabrina.jpg" alt="Un couple souriant devant l'entrée du Salon Sabrina"><figcaption>L'entrée du Salon Sabrina</figcaption></figure>
         <figure><img src="couple-arrivee.jpg" alt="Un couple en tenue de soirée entre dans la salle sur le tapis rouge"><figcaption>Arrivée des invités sur le tapis rouge</figcaption></figure>
         <p class="after">Les photos de la soirée du 12 juin 2027 seront publiées ici après l'événement.</p>
+      </div>
+      <div class="mem-head">
+        <p class="eyebrow">Souvenirs</p>
+        <h3>Gala O.V.E. 2026 · samedi 6 juin 2026 au Salon Sabrina</h3>
+        <p>Retour en images sur la grande soirée de l'an dernier. Touchez une photo pour l'agrandir.</p>
+      </div>
+      <div class="mems" id="mems">
+          <button class="mem" type="button" data-i="0"><img src="gala2026-invitee.jpg" alt="Une invitée souriante applaudit à sa table pendant le gala 2026" width="1620" height="900" loading="lazy"><span>Une invitée rayonnante à table</span></button>
+          <button class="mem" type="button" data-i="1"><img src="gala2026-table.jpg" alt="Table de gala dressée au Salon Sabrina avec champagne et invités en tenue de soirée" width="1620" height="2097" loading="lazy"><span>La table du gala, Salon Sabrina</span></button>
+          <button class="mem" type="button" data-i="2"><img src="gala2026-night-party.jpg" alt="Collage de photos de la soirée : invités, bouteilles et table de gala" width="1080" height="1916" loading="lazy"><span>Night Party : l'ambiance de la nuit</span></button>
+          <button class="mem" type="button" data-i="3"><img src="gala2026-affiche-dj-moy.jpg" alt="Affiche officielle de la soirée annuelle O.V.E. du 6 juin 2026 avec DJ Moy" width="910" height="1614" loading="lazy"><span>L'affiche officielle, animation DJ Moy</span></button>
+          <button class="mem" type="button" data-i="4"><img src="gala2026-affiche-couple.jpg" alt="Illustration d'un couple en costume bleu et robe rouge avec les lettres O.V.E." width="1040" height="1872" loading="lazy"><span>Le couple O.V.E., bleu et rouge</span></button>
+          <button class="mem" type="button" data-i="5"><img src="gala2026-pack-ove.jpg" alt="Affiche du Pack OVE spécial : seau de champagne au Salon Sabrina" width="1080" height="1916" loading="lazy"><span>Le Pack OVE spécial</span></button>
+          <button class="mem" type="button" data-i="6"><img src="gala2026-logo.jpg" alt="Le logo O.V.E. sur fond lumineux" width="1620" height="852" loading="lazy"><span>Le logo O.V.E. à l'honneur</span></button>
+          <button class="mem" type="button" data-i="7"><img src="gala2026-badge-staff.jpg" alt="Badge Staff de l'Organisation Vie et Environnement de Santo Gressier" width="977" height="1625" loading="lazy"><span>Le badge Staff de l'équipe</span></button>
       </div>
     </div>
   </section>
@@ -392,6 +427,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 </footer>
 <nav class="mbar" aria-label="Actions rapides"><a class="btn btn-red" href="#reserver">Réserver · 80 €</a><a class="btn btn-ghost" href="https://wa.me/33680117534?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20pour%20le%20Gala%20O.V.E.%20du%2012%20juin%202027." target="_blank" rel="noopener">WhatsApp</a></nav>
 <div class="toast" id="toast" hidden></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo agrandie"><figure><img id="lb-img" alt=""></figure><p id="lb-cap"></p><button class="x" type="button" aria-label="Fermer">✕</button><button class="pv" type="button" aria-label="Photo précédente">‹</button><button class="nx" type="button" aria-label="Photo suivante">›</button></div>
 <button class="music hint" id="music" type="button" aria-pressed="false" aria-label="Activer la musique de fond"><span class="ico" aria-hidden="true">🔇</span><span class="lbl">Musique</span></button>
 
 <script>
@@ -424,6 +460,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 })();
 </script>
 
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.mem')), lb=document.getElementById('lb'), im=document.getElementById('lb-img'), cap=document.getElementById('lb-cap'), cur=0, last=null, x0=null;
+  function show(i){ cur=(i+items.length)%items.length; var s=items[cur].querySelector('img'); im.src=s.src; im.alt=s.alt; cap.textContent=items[cur].querySelector('span').textContent; }
+  function open(i){ last=document.activeElement; show(i); lb.hidden=false; document.body.style.overflow='hidden'; lb.querySelector('.x').focus(); }
+  function close(){ lb.hidden=true; document.body.style.overflow=''; if(last) last.focus(); }
+  items.forEach(function(b,i){ b.addEventListener('click',function(){ open(i); }); });
+  lb.querySelector('.x').addEventListener('click',close);
+  lb.querySelector('.pv').addEventListener('click',function(){ show(cur-1); });
+  lb.querySelector('.nx').addEventListener('click',function(){ show(cur+1); });
+  lb.addEventListener('click',function(e){ if(e.target===lb||e.target.tagName==='FIGURE') close(); });
+  document.addEventListener('keydown',function(e){ if(lb.hidden) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') show(cur-1); if(e.key==='ArrowRight') show(cur+1); });
+  lb.addEventListener('touchstart',function(e){ x0=e.touches[0].clientX; },{passive:true});
+  lb.addEventListener('touchend',function(e){ if(x0===null) return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>50) show(cur+(dx<0?1:-1)); x0=null; });
+})();
+</script>
 <audio id="bgm" src="musique-gala-ove.mp3" loop preload="auto"></audio>
 <script>
 /* Musique de fond : chanson de l'association, en boucle.
